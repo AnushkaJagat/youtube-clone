@@ -1,0 +1,93 @@
+[{
+  "_id": {
+    "$oid": "69b04cb96275af6f267b91dc"
+  },
+  "channelName": "Code with John",
+  "description": "Programming tutorials and coding tips.",
+  "subscribers": 5200
+},
+{
+  "_id": {
+    "$oid": "69b04cb96275af6f267b91dd"
+  },
+  "channelName": "Tech Insights",
+  "description": "Latest technology news and reviews.",
+  "subscribers": 8300
+},
+{
+  "_id": {
+    "$oid": "69b04cb96275af6f267b91de"
+  },
+  "channelName": "Gaming Arena",
+  "description": "Gameplay videos and gaming highlights.",
+  "subscribers": 15000
+},
+{
+  "_id": {
+    "$oid": "69b04cb96275af6f267b91df"
+  },
+  "channelName": "Music Beats",
+  "description": "Relaxing music and playlists.",
+  "subscribers": 22000
+},
+{
+  "_id": {
+    "$oid": "69b04cb96275af6f267b91e0"
+  },
+  "channelName": "Movie World",
+  "description": "Movie trailers and reviews.",
+  "subscribers": 9500
+},
+{
+  "_id": {
+    "$oid": "69b04cb96275af6f267b91e1"
+  },
+  "channelName": "Web Dev Hub",
+  "description": "Learn full stack development.",
+  "subscribers": 6700
+},
+{
+  "_id": {
+    "$oid": "69b04cb96275af6f267b91e2"
+  },
+  "channelName": "Daily News",
+  "description": "Breaking news and global updates.",
+  "subscribers": 12000
+},
+{
+  "_id": {
+    "$oid": "69b04cb96275af6f267b91e3"
+  },
+  "channelName": "Tech Explained",
+  "description": "Explaining modern technology trends.",
+  "subscribers": 4800
+},
+{
+  "_id": {
+    "$oid": "69b04cb96275af6f267b91e4"
+  },
+  "channelName": "Study Corner",
+  "description": "Study tips and productivity hacks.",
+  "subscribers": 3200
+},
+{
+  "_id": {
+    "$oid": "69b04cb96275af6f267b91e5"
+  },
+  "channelName": "AI Future",
+  "description": "Artificial intelligence tutorials.",
+  "subscribers": 5600
+},
+{
+  "_id": {
+    "$oid": "69b086418e198396d9a9e7a6"
+  },
+  "name": "Anushka Jagat ",
+  "handle": "coder",
+  "owner": {
+    "$oid": "69b0788267ac0c7c12192d3e"
+  },
+  "avatar": "https://i.imgur.com/HeIi0wU.png",
+  "banner": "https://i.imgur.com/Z6a9b8L.png",
+  "__v": 0
+}]

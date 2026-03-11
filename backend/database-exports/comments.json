@@ -1,0 +1,160 @@
+[{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91e8"
+  },
+  "userName": "JohnDoe",
+  "text": "Great tutorial! Helped me understand React quickly.",
+  "videoId": "video01"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91e9"
+  },
+  "userName": "SarahTech",
+  "text": "Very informative video.",
+  "videoId": "video01"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91ea"
+  },
+  "userName": "MikeCoder",
+  "text": "Loved the explanation!",
+  "videoId": "video02"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91eb"
+  },
+  "userName": "EmmaMusic",
+  "text": "Awesome content!",
+  "videoId": "video02"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91ec"
+  },
+  "userName": "GamingPro",
+  "text": "Best gaming video I've watched.",
+  "videoId": "video03"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91ed"
+  },
+  "userName": "TechGuru",
+  "text": "This helped me a lot with Node.js.",
+  "videoId": "video04"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91ee"
+  },
+  "userName": "MovieFan",
+  "text": "Great movie recommendations!",
+  "videoId": "video05"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91ef"
+  },
+  "userName": "NewsDaily",
+  "text": "Very useful tech update.",
+  "videoId": "video06"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91f0"
+  },
+  "userName": "CodeMaster",
+  "text": "Perfect explanation for beginners.",
+  "videoId": "video07"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91f1"
+  },
+  "userName": "StudentLife",
+  "text": "Thank you for this tutorial.",
+  "videoId": "video08"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91f2"
+  },
+  "userName": "JohnDoe",
+  "text": "This video deserves more views!",
+  "videoId": "video09"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91f3"
+  },
+  "userName": "SarahTech",
+  "text": "Amazing content as always.",
+  "videoId": "video10"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91f4"
+  },
+  "userName": "MikeCoder",
+  "text": "Clear and simple explanation.",
+  "videoId": "video11"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91f5"
+  },
+  "userName": "EmmaMusic",
+  "text": "Nice editing and content.",
+  "videoId": "video12"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91f6"
+  },
+  "userName": "GamingPro",
+  "text": "Loved this gameplay!",
+  "videoId": "video13"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91f7"
+  },
+  "userName": "TechGuru",
+  "text": "Very informative tutorial.",
+  "videoId": "video14"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91f8"
+  },
+  "userName": "MovieFan",
+  "text": "Can't wait for the next video!",
+  "videoId": "video15"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91f9"
+  },
+  "userName": "CodeMaster",
+  "text": "Helped me fix my bug.",
+  "videoId": "video01"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91fa"
+  },
+  "userName": "StudentLife",
+  "text": "Best coding tutorial channel!",
+  "videoId": "video02"
+},
+{
+  "_id": {
+    "$oid": "69b04cd26275af6f267b91fb"
+  },
+  "userName": "NewsDaily",
+  "text": "Very useful explanation.",
+  "videoId": "video03"
+}]

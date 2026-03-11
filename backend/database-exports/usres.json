@@ -1,0 +1,110 @@
+[{
+  "_id": {
+    "$oid": "69b04c9c6275af6f267b91d0"
+  },
+  "username": "JohnDoe",
+  "email": "john@example.com",
+  "password": "$2a$10$hashedpassword1",
+  "avatar": "https://randomuser.me/api/portraits/men/1.jpg"
+},
+{
+  "_id": {
+    "$oid": "69b04c9c6275af6f267b91d1"
+  },
+  "username": "SarahTech",
+  "email": "sarah@example.com",
+  "password": "$2a$10$hashedpassword2",
+  "avatar": "https://randomuser.me/api/portraits/women/2.jpg"
+},
+{
+  "_id": {
+    "$oid": "69b04c9c6275af6f267b91d2"
+  },
+  "username": "MikeCoder",
+  "email": "mike@example.com",
+  "password": "$2a$10$hashedpassword3",
+  "avatar": "https://randomuser.me/api/portraits/men/3.jpg"
+},
+{
+  "_id": {
+    "$oid": "69b04c9c6275af6f267b91d3"
+  },
+  "username": "EmmaMusic",
+  "email": "emma@example.com",
+  "password": "$2a$10$hashedpassword4",
+  "avatar": "https://randomuser.me/api/portraits/women/4.jpg"
+},
+{
+  "_id": {
+    "$oid": "69b04c9c6275af6f267b91d4"
+  },
+  "username": "GamingPro",
+  "email": "gamer@example.com",
+  "password": "$2a$10$hashedpassword5",
+  "avatar": "https://randomuser.me/api/portraits/men/5.jpg"
+},
+{
+  "_id": {
+    "$oid": "69b04c9c6275af6f267b91d5"
+  },
+  "username": "TechGuru",
+  "email": "techguru@example.com",
+  "password": "$2a$10$hashedpassword6",
+  "avatar": "https://randomuser.me/api/portraits/men/6.jpg"
+},
+{
+  "_id": {
+    "$oid": "69b04c9c6275af6f267b91d6"
+  },
+  "username": "MovieFan",
+  "email": "movie@example.com",
+  "password": "$2a$10$hashedpassword7",
+  "avatar": "https://randomuser.me/api/portraits/women/7.jpg"
+},
+{
+  "_id": {
+    "$oid": "69b04c9c6275af6f267b91d7"
+  },
+  "username": "NewsDaily",
+  "email": "news@example.com",
+  "password": "$2a$10$hashedpassword8",
+  "avatar": "https://randomuser.me/api/portraits/men/8.jpg"
+},
+{
+  "_id": {
+    "$oid": "69b04c9c6275af6f267b91d8"
+  },
+  "username": "CodeMaster",
+  "email": "code@example.com",
+  "password": "$2a$10$hashedpassword9",
+  "avatar": "https://randomuser.me/api/portraits/men/9.jpg"
+},
+{
+  "_id": {
+    "$oid": "69b04c9c6275af6f267b91d9"
+  },
+  "username": "StudentLife",
+  "email": "student@example.com",
+  "password": "$2a$10$hashedpassword10",
+  "avatar": "https://randomuser.me/api/portraits/women/10.jpg"
+},
+{
+  "_id": {
+    "$oid": "69b0788267ac0c7c12192d3e"
+  },
+  "username": "Anushka Jagat ",
+  "email": "anushkajagat06@gmail.com",
+  "password": "$2b$10$NHoTuKD5CPOMt5NI1yl2xOigmsn4mynNE4jTg9lT6a/CgURzymSsy",
+  "channels": [],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "69b07ba167ac0c7c12192d63"
+  },
+  "username": "ishita",
+  "email": "ishita@gmail.com",
+  "password": "$2b$10$5bBy8L82YDhVHXuEcuJdkeMwazdFSDwXvKkR32yTfUZ1wqyEnfkwm",
+  "channels": [],
+  "__v": 0
+}]
