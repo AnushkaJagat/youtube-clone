@@ -152,6 +152,10 @@ Possible enhancements:
 This project demonstrates a complete MERN stack application with authentication, video management, and comment interaction.
 It replicates the basic structure and functionality of YouTube while showcasing full-stack development concepts.
 
+# Commits
+
+Update project documentation
+
 # GitHub Repository link - 
 
 # Author
